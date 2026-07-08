@@ -1,5 +1,5 @@
 <h1>Hi 👋, I'm Siddhesh</h1>
-<p>A passionate frontend developer from India</p>
+<p>A passionate Software Engineer from India</p>
 <h2>🚀 Languages and Tools I Use</h2>
 
 <p align="">
